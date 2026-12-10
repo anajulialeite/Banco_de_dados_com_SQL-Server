@@ -1,6 +1,7 @@
 # Wesley
 
-<img src="https://techstack-generator.vercel.app/mysql-icon.svg" alt="icon" align="left" width="100"/>
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg"  align="left" width="100" />
 
 Este repositório contém exercícios feitos em sala de aula em Banco de Dados com SQL Server, com o professor Wesley Neves
 
